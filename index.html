@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6c63ff">
+  <title>Balloon Pop! — Pop to the Top</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header class="top-bar">
+      <a class="brand" href="#" aria-label="Balloon Pop home">🎈 <span>BALLOON POP!</span></a>
+      <button class="sound-button" id="sound-button" type="button" aria-pressed="false" aria-label="Turn sound off">🔊 Sound on</button>
+    </header>
+
+    <section class="game-card" aria-label="Balloon Pop game">
+      <div class="score-bar" aria-label="Game status">
+        <div class="stat"><span class="stat-label">SCORE</span><strong id="score">0</strong></div>
+        <div class="stat timer-stat"><span class="stat-label">TIME</span><strong id="time">30</strong></div>
+        <div class="stat"><span class="stat-label">BEST</span><strong id="best-score">0</strong></div>
+      </div>
+
+      <div class="play-area" id="play-area" aria-label="Game area. Tap or click balloons to pop them." aria-live="off">
+        <div class="screen start-screen" id="start-screen">
+          <div class="hero-balloon" aria-hidden="true">🎈</div>
+          <p class="eyebrow">READY, SET, POP!</p>
+          <h1>BALLOON POP!</h1>
+          <p class="intro">Tap or click the balloons to pop them!</p>
+          <ol class="rules">
+            <li>Click or tap a balloon to pop it.</li>
+            <li>Every popped balloon gives 1 point.</li>
+            <li>You have 30 seconds to score as many points as possible.</li>
+            <li>Try to beat your best score!</li>
+          </ol>
+          <button class="primary-button" id="start-button" type="button">Start Game <span aria-hidden="true">→</span></button>
+        </div>
+
+        <div class="screen end-screen" id="end-screen" hidden>
+          <div class="end-icon" aria-hidden="true">✨</div>
+          <p class="eyebrow">NICE PLAYING!</p>
+          <h2>Game Over!</h2>
+          <p class="final-copy">You popped <strong id="final-score">0</strong> balloons.</p>
+          <p class="best-copy" id="best-message">Best score: 0</p>
+          <button class="primary-button" id="again-button" type="button">Play Again <span aria-hidden="true">↻</span></button>
+        </div>
+      </div>
+      <p class="hint" id="game-hint">Ready when you are — get those balloons!</p>
+    </section>
+    <footer>Made for big smiles and quick fingers <span aria-hidden="true">✦</span></footer>
+  </main>
+</body>
+</html>
